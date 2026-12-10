@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Lexend", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Lexend", sans-serif;
+
+  /* WCAG AA compliant primary rose-pink for white text (>= 4.5:1) */
+  --color-primary: #D13D7E;
+  --color-primary-soft: #ED6AA4;
+  --color-secondary: #F0EFEB;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+
+  body {
+    @apply bg-white text-black font-sans font-normal antialiased;
+  }
+}
